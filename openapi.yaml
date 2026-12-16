@@ -1,0 +1,18 @@
+openapi: 3.0.3
+info:
+  title: Hello Service
+  version: 1.0.0
+  description: A minimal Flask service with a single greeting endpoint.
+paths:
+  /hello:
+    get:
+      operationId: getHello
+      summary: Returns a greeting
+      responses:
+        "200":
+          description: The greeting
+          content:
+            text/html:
+              schema:
+                type: string
+                example: Hello, World!

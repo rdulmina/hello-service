@@ -1,0 +1,15 @@
+# OpenChoreo workload descriptor: the build turns it into the integration's Workload.
+apiVersion: openchoreo.dev/v1alpha1
+
+metadata:
+  name: hello-service
+
+endpoints:
+  - name: hello-api
+    visibility:
+      - external
+    # Google Cloud Buildpacks start the app with `gunicorn -b :8080 main:app`.
+    port: 8080
+    type: HTTP
+    # Lets the API gateway route each path; relative to this file.
+    schemaFile: openapi.yaml
