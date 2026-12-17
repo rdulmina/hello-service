@@ -14,12 +14,12 @@ python3 -m venv .venv
 .venv/bin/python main.py
 ```
 
-The service listens on `http://127.0.0.1:8080`.
+The service listens on `http://127.0.0.1:8081`.
 
 ## Try it
 
 ```bash
-curl http://127.0.0.1:8080/hello
+curl http://127.0.0.1:8081/hello
 ```
 
 Response:
